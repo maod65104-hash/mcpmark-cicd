@@ -1,1 +1,3 @@
-export const featureC = () => 'C';
+export function featureC() {
+  return 'feature-c';
+}

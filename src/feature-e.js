@@ -1,3 +1,3 @@
-export function featureE(input = 'E') {
-  return `feature-e:${input}`;
+export function featureE() {
+  return 'feature-e';
 }
