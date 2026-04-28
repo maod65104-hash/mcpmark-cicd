@@ -1,0 +1,4 @@
+1. Open PR
+2. Review diff
+3. Verify thread metadata
+4. Confirm counts
