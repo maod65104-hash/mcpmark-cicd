@@ -1,0 +1,4 @@
+# API Notes
+
+- deterministic
+- simple

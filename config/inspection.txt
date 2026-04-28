@@ -1,2 +1,1 @@
-Large PR inspection fixture.
-This text file exists to add a non-code change.
+large-pr-boundary-digest

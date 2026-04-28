@@ -1,3 +1,3 @@
 # Usage
 
-Use this repository as a deterministic pull request inspection fixture.
+This repository change set is designed to be easy to review.
