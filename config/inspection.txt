@@ -1,0 +1,2 @@
+inspection-mode=large-pr
+files=many
